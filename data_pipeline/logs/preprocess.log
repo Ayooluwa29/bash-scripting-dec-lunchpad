@@ -2,3 +2,20 @@ Cleaned records saved to '/home/jesuniyig/data_pipeline/output/cleaned_sales_dat
 Cleaned records saved to '/home/jesuniyig/data_pipeline/output/cleaned_sales_data.csv'as at 2025-10-03 07:57:52.
 Cleaned records saved to '/home/jesuniyig/data_pipeline/output/cleaned_sales_data.csv'as at 2025-10-03 13:31:11.
 Error: Input file '/home/jesuniyig/data_pipeline/input/sales_dataa.csv' not found 2025-10-03 14:11:39.
+========================================
+Process run started at: Thu Oct 30 17:58:25 WAT 2025.
+<Thu Oct 30 17:58:25 WAT 2025> Dataset already exists at /Users/aygbedu/Dec-Lunchpad/bash-scripting-dec-lunchpad/data_pipeline/input/sales_data.csv. Skipping download.
+<Thu Oct 30 17:58:25 WAT 2025> Starting data cleaning...
+<Thu Oct 30 17:58:25 WAT 2025> ERROR: Data cleaning failed.
+========================================
+Process run started at: Thu Oct 30 18:17:09 WAT 2025.
+[Thu Oct 30 18:17:09 WAT 2025] Dataset already exists at /Users/aygbedu/Dec-Lunchpad/bash-scripting-dec-lunchpad/data_pipeline/input/sales_data.csv. Skipping download.
+[Thu Oct 30 18:17:09 WAT 2025] Starting data cleaning...
+[Thu Oct 30 18:17:09 WAT 2025] ERROR: Data cleaning failed.
+========================================
+Process run started at: Thu Oct 30 18:41:32 WAT 2025.
+[Thu Oct 30 18:41:32 WAT 2025] Dataset already exists at /Users/aygbedu/Dec-Lunchpad/bash-scripting-dec-lunchpad/data_pipeline/input/sales_data.csv. Skipping download.
+[Thu Oct 30 18:41:32 WAT 2025] Starting data cleaning...
+[Thu Oct 30 18:41:32 WAT 2025] Data cleaned successfully. Cleaned file saved to /Users/aygbedu/Dec-Lunchpad/bash-scripting-dec-lunchpad/data_pipeline/output/cleaned_sales_data.csv.
+Pipeline completed successfully at: Thu Oct 30 18:41:32 WAT 2025.
+========================================
